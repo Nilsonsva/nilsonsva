@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background: Deep Navy Blue -->
+  <rect width="512" height="512" rx="128" fill="#021128"/>
+  
+  <!-- Outer Glow for the Logo -->
+  <circle cx="256" cy="256" r="180" fill="#1e4ed8" opacity="0.15" filter="blur(20px)" />
+  
+  <!-- GET Logo Group -->
+  <g transform="translate(256, 256)">
+    <!-- G Letter (White, Bold Italic Sans-serif) -->
+    <text x="-150" y="55" font-family="'Montserrat', 'Inter', 'Arial Black', sans-serif" font-size="170" font-weight="900" font-style="italic" fill="#ffffff" text-anchor="middle" letter-spacing="-5">G</text>
+    
+    <!-- Tilted Tag in the center (representing E) -->
+    <g transform="rotate(10) translate(-5, -15)">
+      <!-- Tag Shadow -->
+      <rect x="-65" y="-115" width="130" height="230" rx="24" fill="#000000" opacity="0.4"/>
+      <!-- Tag Body (Vibrant Royal Blue) -->
+      <rect x="-60" y="-120" width="120" height="220" rx="22" fill="#0055ff" stroke="#4d94ff" stroke-width="6"/>
+      <!-- Tag Hole -->
+      <circle cx="0" cy="-85" r="12" fill="#021128"/>
+      <!-- Letter E inside Tag (White) -->
+      <text x="-2" y="50" font-family="'Montserrat', 'Inter', 'Arial Black', sans-serif" font-size="135" font-weight="900" font-style="italic" fill="#ffffff" text-anchor="middle">E</text>
+    </g>
+    
+    <!-- T Letter (White, Bold Italic Sans-serif) -->
+    <text x="145" y="55" font-family="'Montserrat', 'Inter', 'Arial Black', sans-serif" font-size="170" font-weight="900" font-style="italic" fill="#ffffff" text-anchor="middle" letter-spacing="-5">T</text>
+  </g>
+</svg>

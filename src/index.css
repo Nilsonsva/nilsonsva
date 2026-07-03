@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background: white;
+    margin: 0;
+    padding: 0;
+  }
+  
+  @page {
+    size: letter;
+    margin: 0;
+  }
+
+  /* Ocultar elementos de UI na impressão */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Garantir que as páginas renderizadas sejam a única coisa visível */
+  .print-area {
+    display: block !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+}

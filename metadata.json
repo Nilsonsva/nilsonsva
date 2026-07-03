@@ -1,0 +1,8 @@
+{
+  "name": "Impressão de Etiquetas Colacril",
+  "description": "Aplicativo para criação e impressão de etiquetas usando o padrão Colacril / Avery Carta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
